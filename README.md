@@ -1,13 +1,13 @@
-# 职秘 JobPolit
+# 职秘 JobPilot
 
 > **你的 24 小时 AI 求职副驾驶 —— 把时间留给面试，把重复琐事交给职秘。**
 
-[![Latest Release](https://img.shields.io/badge/版本-v1.0.0-blue?style=flat-square)](https://github.com/TironFox/JobPolit/releases/tag/v1.0.0)
-[![Platform](https://img.shields.io/badge/平台-macOS%20Apple%20Silicon-black?style=flat-square)](https://github.com/TironFox/JobPolit/releases/tag/v1.0.0)
+[![Latest Release](https://img.shields.io/badge/版本-v1.0.0-blue?style=flat-square)](https://github.com/TironFox/JobPilot/releases/tag/v1.0.0)
+[![Platform](https://img.shields.io/badge/平台-macOS%20Apple%20Silicon-black?style=flat-square)](https://github.com/TironFox/JobPilot/releases/tag/v1.0.0)
 
 ---
 
-## 为什么做「职秘 JobPolit」？
+## 为什么做「职秘 JobPilot」？
 
 找工作最消耗人的，往往不是面试本身，而是面试之前无休止的机械重复：
 
@@ -18,7 +18,7 @@
 
 ---
 
-## 职秘 JobPolit 如何帮你解决？
+## 职秘 JobPilot 如何帮你解决？
 
 ### 1. 智能筛选与精准建联 —— 只把精力花在对的岗位上
 设定好你的目标城市、岗位方向、薪资底线和排除条件，职秘会结合你的简历背景逐一评估岗位匹配度：自动过滤不合适的岗位与无效噪音，只对真正匹配的优质机会发起沟通，并根据每个岗位的具体要求生成贴合度更高的专属开场白，告别「千人一面」的群发感。
@@ -41,9 +41,9 @@
 
 | 平台 | 版本 | 下载链接 |
 | :--- | :--- | :--- |
-| **macOS（Apple Silicon M1/M2/M3/M4）** | `v1.0.0` | 👉 [点击下载 职秘JobPolit-v1.0.0-arm64.dmg](https://github.com/TironFox/JobPolit/releases/download/v1.0.0/JobPolit-v1.0.0-arm64.dmg) |
+| **macOS（Apple Silicon M1/M2/M3/M4）** | `v1.0.0` | 👉 [点击下载 职秘JobPilot-v1.0.0-arm64.dmg](https://github.com/TironFox/JobPilot/releases/download/v1.0.0/JobPilot-v1.0.0-arm64.dmg) |
 
-> 更多发布历史与校验信息请查看：[Releases 页面](https://github.com/TironFox/JobPolit/releases)
+> 更多发布历史与校验信息请查看：[Releases 页面](https://github.com/TironFox/JobPilot/releases)
 
 ### macOS 安装说明
 1. 下载 `.dmg` 安装包后双击打开，将应用图标拖入 **Applications（应用程序）** 文件夹；
