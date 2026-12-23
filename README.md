@@ -2,8 +2,8 @@
 
 > **你的 24 小时 AI 求职副驾驶 —— 先看哪些岗位值得投，再决定要不要发；把重复筛选留给职秘，把时间留给面试准备。**
 
-[![Latest Release](https://img.shields.io/badge/版本-v1.0.1-blue?style=flat-square)](https://github.com/TironFox/JobPilot/releases/tag/v1.0.1)
-[![Platform](https://img.shields.io/badge/平台-macOS%20Apple%20Silicon%20%26%20Intel-black?style=flat-square)](https://github.com/TironFox/JobPilot/releases/tag/v1.0.1)
+[![Latest Release](https://img.shields.io/badge/版本-v1.0.2-blue?style=flat-square)](https://github.com/TironFox/JobPilot/releases/tag/v1.0.2)
+[![Platform](https://img.shields.io/badge/平台-macOS%20Apple%20Silicon%20%26%20Intel-black?style=flat-square)](https://github.com/TironFox/JobPilot/releases/tag/v1.0.2)
 [![Docs](https://img.shields.io/badge/官方飞书文档-使用指南与交流-00b96b?style=flat-square)](https://my.feishu.cn/wiki/TCvZwlKERinYARkD73pcZUkenCb)
 
 ---
@@ -38,14 +38,14 @@
 
 ---
 
-## 立即下载（v1.0.1 公开版）
+## 立即下载（v1.0.2 公开版）
 
 请按你的 Mac 芯片型号选择对应安装包（点击左上角苹果图标 →「关于本机」可查看芯片类型）：
 
 | 适用机型 | 版本 | 下载链接 |
 | :--- | :---: | :--- |
-| **macOS · Apple Silicon（M1 / M2 / M3 / M4）** | `v1.0.1` | 👉 [下载 JobPilot-v1.0.1-arm64.dmg](https://github.com/TironFox/JobPilot/releases/download/v1.0.1/JobPilot-v1.0.1-arm64.dmg) |
-| **macOS · Intel 芯片（x86_64）** | `v1.0.1` | 👉 [下载 JobPilot-v1.0.1-x86_64.dmg](https://github.com/TironFox/JobPilot/releases/download/v1.0.1/JobPilot-v1.0.1-x86_64.dmg) |
+| **macOS · Apple Silicon（M1 / M2 / M3 / M4）** | `v1.0.2` | 👉 [下载 JobPilot-v1.0.2-arm64.dmg](https://github.com/TironFox/JobPilot/releases/download/v1.0.2/JobPilot-v1.0.2-arm64.dmg) |
+| **macOS · Intel 芯片（x86_64）** | `v1.0.2` | 👉 [下载 JobPilot-v1.0.2-x86_64.dmg](https://github.com/TironFox/JobPilot/releases/download/v1.0.2/JobPilot-v1.0.2-x86_64.dmg) |
 | **Windows 版本** | 规划中 | 👉 [前往 Issue #1 预约登记](https://github.com/TironFox/JobPilot/issues/1) |
 
 > 更多发布历史与 SHA256 校验信息请查看：[Releases 页面](https://github.com/TironFox/JobPilot/releases)
