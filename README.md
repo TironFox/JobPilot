@@ -93,8 +93,8 @@
 
 ---
 
-## 上手文档、问题反馈与售后联系
+## 上手文档、问题反馈与联系方式
 
 - **官方飞书文档（安装放行 / 1 分钟配 DeepSeek / 购卡激活 / 常见问题）**：👉 https://my.feishu.cn/wiki/TCvZwlKERinYARkD73pcZUkenCb
 - **问题反馈与诊断包指引**：👉 [Issue #2](https://github.com/TironFox/JobPilot/issues/2)（在软件内「设置 → 会员与诊断」可一键导出已脱敏的诊断包 `.zip`，不含个人隐私）
-- **售后与退款邮箱**：`tironfu@gmail.com`（如需协助或申请退款，请发邮件并附上订单号与简单说明）
+- **联系与支持邮箱**：`tironfu@gmail.com`（使用过程中遇到任何问题，欢迎发邮件联系）
