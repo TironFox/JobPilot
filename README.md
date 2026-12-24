@@ -3,7 +3,7 @@
 > **给有经验、正在看机会的职场人的求职助手 —— 精准筛岗不乱投、30 秒看清公司与面试策略、遇约面立刻叫你本人拍板，所有数据只留自己电脑。**
 
 [![Latest Release](https://img.shields.io/badge/版本-v1.0.3-blue?style=flat-square)](https://github.com/TironFox/JobPilot/releases/tag/v1.0.3)
-[![Platform](https://img.shields.io/badge/首发平台-macOS%20(M系列%20%2F%20Intel)-black?style=flat-square)](https://github.com/TironFox/JobPilot/releases/tag/v1.0.2)
+[![Platform](https://img.shields.io/badge/首发平台-macOS%20(M系列%20%2F%20Intel)-black?style=flat-square)](https://github.com/TironFox/JobPilot/releases/tag/v1.0.3)
 [![Docs](https://img.shields.io/badge/官方飞书文档-上手指南与交流-00b96b?style=flat-square)](https://my.feishu.cn/wiki/TCvZwlKERinYARkD73pcZUkenCb)
 
 ---
@@ -71,7 +71,7 @@
 
 ## 体验权益、价格方案与购前须知
 
-### 1. 免费下载，先享 3 天完整体验
+### 1. 免费下载，先享 3 天体验
 - **下载即享 3 天体验额度**（包含精准筛岗、沟通辅助、30 秒企业洞察与面试策略、投递复盘），先在真实求职中亲身试过觉得顺手，再决定是否续用；
 - 3 天体验结束后，软件自动保留免费基础功能，你在本地保存的所有简历、聊天和投递记录都不会丢失。
 
