@@ -2,7 +2,7 @@
 
 > **给有经验、正在看机会的职场人的求职助手 —— 精准筛岗不乱投、30 秒看清公司与面试策略、遇约面立刻叫你本人拍板，所有数据只留自己电脑。**
 
-[![Latest Release](https://img.shields.io/badge/版本-v1.0.2-blue?style=flat-square)](https://github.com/TironFox/JobPilot/releases/tag/v1.0.2)
+[![Latest Release](https://img.shields.io/badge/版本-v1.0.3-blue?style=flat-square)](https://github.com/TironFox/JobPilot/releases/tag/v1.0.3)
 [![Platform](https://img.shields.io/badge/首发平台-macOS%20(M系列%20%2F%20Intel)-black?style=flat-square)](https://github.com/TironFox/JobPilot/releases/tag/v1.0.2)
 [![Docs](https://img.shields.io/badge/官方飞书文档-上手指南与交流-00b96b?style=flat-square)](https://my.feishu.cn/wiki/TCvZwlKERinYARkD73pcZUkenCb)
 
@@ -44,7 +44,7 @@
 
 ---
 
-## 立即下载（v1.0.2 公开版）
+## 立即下载（v1.0.3 公开版）
 
 > 当前首发提供 **macOS 版本（M 系列 / Intel）**，Windows 版本开发中，欢迎预约通知。
 
@@ -52,8 +52,8 @@
 
 | 适用机型 | 版本 | 官方下载 |
 | :--- | :---: | :--- |
-| **macOS · Apple Silicon（M1 / M2 / M3 / M4）** | `v1.0.2` | 👉 [下载 JobPilot-v1.0.2-arm64.dmg](https://github.com/TironFox/JobPilot/releases/download/v1.0.2/JobPilot-v1.0.2-arm64.dmg) |
-| **macOS · Intel 芯片（x86_64）** | `v1.0.2` | 👉 [下载 JobPilot-v1.0.2-x86_64.dmg](https://github.com/TironFox/JobPilot/releases/download/v1.0.2/JobPilot-v1.0.2-x86_64.dmg) |
+| **macOS · Apple Silicon（M1 / M2 / M3 / M4）** | `v1.0.3` | 👉 [下载 JobPilot-v1.0.3-arm64.dmg](https://github.com/TironFox/JobPilot/releases/download/v1.0.3/JobPilot-v1.0.3-arm64.dmg) |
+| **macOS · Intel 芯片（x86_64）** | `v1.0.3` | 👉 [下载 JobPilot-v1.0.3-x86_64.dmg](https://github.com/TironFox/JobPilot/releases/download/v1.0.3/JobPilot-v1.0.3-x86_64.dmg) |
 | **Windows 版本** | 开发中 | 👉 [前往 Issue #1 预约通知](https://github.com/TironFox/JobPilot/issues/1) |
 
 - **国内网盘备用下载**：[夸克网盘直达](https://pan.quark.cn/s/a410751e0c97?pwd=Eerm)（提取码：`Eerm`）
