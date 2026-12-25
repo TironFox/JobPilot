@@ -3,7 +3,7 @@
 > **给有经验、正在看机会的职场人的求职助手 —— 精准筛岗不乱投、30 秒看清公司与面试策略、遇约面立刻叫你本人拍板，所有数据只留自己电脑。**
 
 [![Latest Release](https://img.shields.io/badge/版本-v1.0.4-blue?style=flat-square)](https://github.com/TironFox/JobPilot/releases/tag/v1.0.4)
-[![Platform](https://img.shields.io/badge/首发平台-macOS%20(M系列%20%2F%20Intel)-black?style=flat-square)](https://github.com/TironFox/JobPilot/releases/tag/v1.0.3)
+[![Platform](https://img.shields.io/badge/首发平台-macOS%20(M系列%20%2F%20Intel)-black?style=flat-square)](https://github.com/TironFox/JobPilot/releases/tag/v1.0.4)
 [![Docs](https://img.shields.io/badge/官方飞书文档-上手指南与交流-00b96b?style=flat-square)](https://my.feishu.cn/wiki/TCvZwlKERinYARkD73pcZUkenCb)
 
 ---
