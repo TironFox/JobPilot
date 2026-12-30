@@ -3,7 +3,7 @@
 > **给有经验、正在看机会的职场人的求职助手 —— 精准筛岗不乱投、30 秒看清公司与面试策略、遇约面立刻叫你本人拍板，所有数据只留自己电脑。**
 
 [![Latest Release](https://img.shields.io/badge/版本-v1.3.0-blue?style=flat-square)](https://github.com/TironFox/JobPilot/releases/tag/v1.3.0)
-[![Platform](https://img.shields.io/badge/首发平台-macOS%20(M系列%20%2F%20Intel)-black?style=flat-square)](https://github.com/TironFox/JobPilot/releases/tag/v1.0.4)
+[![Platform](https://img.shields.io/badge/首发平台-macOS%20(M系列%20%2F%20Intel)-black?style=flat-square)](https://github.com/TironFox/JobPilot/releases/tag/v1.3.0)
 [![Docs](https://img.shields.io/badge/官方飞书文档-上手指南与交流-00b96b?style=flat-square)](https://my.feishu.cn/wiki/TCvZwlKERinYARkD73pcZUkenCb)
 [![WeChat](https://img.shields.io/badge/微信公众号-职人影分身-07c160?style=flat-square)](#上手文档问题反馈与联系方式)
 
@@ -16,7 +16,7 @@
 - **刷岗位太耗时，下班刷到麻木**：每天花两三个小时翻招聘列表，点进去一大半是外包、猎头、不活跃或要求完全对不上的岗位，真正值得投的没几个；
 - **乱投反而招 HR 反感，已读不回越来越多**：HR 通常只花 5–10 秒看简历匹配度，盲目广撒网不仅石沉大海，还容易被直接拉黑；
 - **真正的好机会埋在消息堆里**：谁要了简历、谁发了面试邀约、这家公司靠不靠谱、面试该怎么准备，全散在聊天窗口里，白天上班根本顾不过来；
-- **投完心里没底，不知道怎么调方向**：投了一两百个岗位却说不清哪个方向、哪组关键词反馈更好，只能凭感觉继续试。
+- **投完心里没底，不知道怎么调方向**：投了一两百个岗位却说不清哪个方向、哪组关键词反馈最好，只能凭感觉继续试。
 
 ---
 
@@ -78,13 +78,13 @@
 
 ### 2. Pro 会员周期卡（三档功能完全一致，仅按时长区分）
 
-| 套餐名称 | 有效时长 | 价格 | 适用场景 |
-| :--- | :---: | :---: | :--- |
-| **7 天体验续费卡** | 7 天 | **¥19.9** | 短期集中冲刺，或 3 天体验后继续深度试用 |
-| **30 天月卡（推荐）** | 30 天 | **¥69** | 完整覆盖一轮找工作、筛岗到面试的黄金周期 |
-| **90 天季卡** | 90 天 | **¥149** | 边工作边慢慢看机会，长期精细筛选与复盘 |
+| 套餐名称 | 有效时长 | 价格 | 适用场景 | 官方购卡入口（面包多自动发码） |
+| :--- | :---: | :---: | :--- | :---: |
+| **7 天体验续费卡** | 7 天 | **¥19.9** | 短期集中冲刺，或 3 天体验后继续深度试用 | 👉 [立即购买](https://mbd.pub/o/bread/YZaakphsaA==) |
+| **30 天月卡（推荐）** | 30 天 | **¥69** | 完整覆盖一轮找工作、筛岗到面试的黄金周期 | 👉 [立即购买](https://mbd.pub/o/bread/YZaakphsag==) |
+| **90 天季卡** | 90 天 | **¥149** | 边工作边慢慢看机会，长期精细筛选与复盘 | 👉 [立即购买](https://mbd.pub/o/bread/YZaakphsbA==) |
 
-> 3 天体验期满后如何购卡与激活，请查看 [官方飞书文档](https://my.feishu.cn/wiki/TCvZwlKERinYARkD73pcZUkenCb)。
+> 付款后系统自动通过面包多私信/微信发送专属激活码；打开职秘 JobPilot → 直接点击左侧菜单栏下方 **「会员管理」** 粘贴激活即可立即生效。详细步骤见 [官方飞书文档](https://my.feishu.cn/wiki/TCvZwlKERinYARkD73pcZUkenCb)。
 
 ### 3. 购前必读（透明告知）
 - **系统与环境说明**：当前首发提供 macOS 版本（M 系列 / Intel），需电脑已安装 Google Chrome 浏览器；Windows 版本开发中，欢迎先去 [Issue #1](https://github.com/TironFox/JobPilot/issues/1) 预约通知。
@@ -98,5 +98,5 @@
 
 - **官方微信公众号**：微信搜索关注 **`职人影分身`**（职秘 JobPilot 官方账号），回复 `下载`、`续费`、`Win`、`售后` 获取最新安装包镜像、上手指南、Windows 预约与售后指引
 - **官方飞书文档（安装放行 / 1 分钟配 DeepSeek / 购卡激活 / 常见问题）**：👉 https://my.feishu.cn/wiki/TCvZwlKERinYARkD73pcZUkenCb
-- **问题反馈与诊断包指引**：👉 [Issue #2](https://github.com/TironFox/JobPilot/issues/2)（在软件内「设置 → 会员与诊断」可一键导出已脱敏的诊断包 `.zip`，不含个人隐私）
+- **问题反馈与诊断包指引**：👉 [Issue #2](https://github.com/TironFox/JobPilot/issues/2)（在软件左侧菜单栏下方 **「系统诊断」** 可一键导出已脱敏的诊断包 `.zip`，不含个人隐私）
 - **联系与支持邮箱**：`tironfu@gmail.com`（使用过程中遇到任何问题，欢迎发邮件联系）
