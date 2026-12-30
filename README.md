@@ -5,6 +5,7 @@
 [![Latest Release](https://img.shields.io/badge/版本-v1.0.5-blue?style=flat-square)](https://github.com/TironFox/JobPilot/releases/tag/v1.0.5)
 [![Platform](https://img.shields.io/badge/首发平台-macOS%20(M系列%20%2F%20Intel)-black?style=flat-square)](https://github.com/TironFox/JobPilot/releases/tag/v1.0.4)
 [![Docs](https://img.shields.io/badge/官方飞书文档-上手指南与交流-00b96b?style=flat-square)](https://my.feishu.cn/wiki/TCvZwlKERinYARkD73pcZUkenCb)
+[![WeChat](https://img.shields.io/badge/微信公众号-职人影分身-07c160?style=flat-square)](#上手文档问题反馈与联系方式)
 
 ---
 
@@ -95,6 +96,7 @@
 
 ## 上手文档、问题反馈与联系方式
 
+- **官方微信公众号**：微信搜索关注 **`职人影分身`**（职秘 JobPilot 官方账号），回复 `下载`、`续费`、`Win`、`售后` 获取最新安装包镜像、上手指南、Windows 预约与售后指引
 - **官方飞书文档（安装放行 / 1 分钟配 DeepSeek / 购卡激活 / 常见问题）**：👉 https://my.feishu.cn/wiki/TCvZwlKERinYARkD73pcZUkenCb
 - **问题反馈与诊断包指引**：👉 [Issue #2](https://github.com/TironFox/JobPilot/issues/2)（在软件内「设置 → 会员与诊断」可一键导出已脱敏的诊断包 `.zip`，不含个人隐私）
 - **联系与支持邮箱**：`tironfu@gmail.com`（使用过程中遇到任何问题，欢迎发邮件联系）
